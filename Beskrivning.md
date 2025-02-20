@@ -3,15 +3,15 @@
 Detta är ett mindre kodtest som du kan genomföra hemma när det passar dig. Syftet är att ge oss en utgångspunkt för diskussion under din intervju.
 
 ## Backend
-vi skulle vilja se en sln innehållande en liten smidig backend, med ett api där man kan
+Vi vill att du skapar en .sln-lösning med en liten och smidig backend som innehåller ett API med följande funktionalitet:
 
 * Hämta ett set av frågor
 * Posta in svar på hämtade frågor
 * Hämta ut ett resultat.
 
-Frågor och svar är helt ok att spara in memory, med databaskoppling är alltid trevligt (valfritt vilken)
+Det är helt okej att lagra frågor och svar in-memory, men om du vill koppla mot en databas är det fritt fram att välja vilken.
 
-Vill man och känner för det, kan man sätta upp någon typ av Authentication.
+Om du vill kan du även implementera någon form av autentisering.
 
 
 ## Frontend
