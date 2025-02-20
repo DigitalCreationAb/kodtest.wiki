@@ -18,8 +18,9 @@ Om du vill kan du även implementera någon form av autentisering.
 
 Bygg en enkel frontend med valfri teknik som innehåller:
 
-Ett formulär där användaren kan genomföra quizet
-En sida där resultatet presenteras
+* Ett formulär där användaren kan genomföra quizet
+* En sida där resultatet presenteras
+
 Det behöver inte vara en avancerad eller snygg design, men det är helt upp till dig hur mycket du vill lägga på det.
 
 ## Slutprodukt
