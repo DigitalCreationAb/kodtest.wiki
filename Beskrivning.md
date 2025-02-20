@@ -1,6 +1,6 @@
 # Kodtest Quiz
 
-Ett litet, test att göra hemma när det passar dig bäst. Är mest för att ha ett underlag vi kan diskutera runt vid din intervju.
+Detta är ett mindre kodtest som du kan genomföra hemma när det passar dig. Syftet är att ge oss en utgångspunkt för diskussion under din intervju.
 
 ## Backend
 vi skulle vilja se en sln innehållande en liten smidig backend, med ett api där man kan
