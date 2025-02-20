@@ -16,8 +16,12 @@ Om du vill kan du även implementera någon form av autentisering.
 
 ## Frontend
 
-En mindre frontend byggd med valfri teknik, simpelt formulär för quizet och sen en sida där resultat presenteras, behöver inte vara någon snygg design ifall man inte känner för det.
+Bygg en enkel frontend med valfri teknik som innehåller:
+
+Ett formulär där användaren kan genomföra quizet
+En sida där resultatet presenteras
+Det behöver inte vara en avancerad eller snygg design, men det är helt upp till dig hur mycket du vill lägga på det.
 
 ## Slutprodukt
 
-Ett uppladdat repo på t.ex Github, som vi använder som diskussionsämne när vi ses för intervju.
+Ladda upp din lösning i ett publikt eller privat repo (t.ex. på GitHub) och dela det med oss. Vi kommer att använda det som diskussionsunderlag under intervjun.
