@@ -1,4 +1,3 @@
-# Kodtest Quiz
 
 Detta är ett mindre kodtest som du kan genomföra hemma när det passar dig. Syftet är att ge oss en utgångspunkt för diskussion under din intervju.
 
